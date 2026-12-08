@@ -1,0 +1,24 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        description: Optional MoveKit API key to connect to https://movekit.com/mcp and check owned exercises. Leave blank for the free keyless catalogue.
+      url:
+        type: string
+        description: Optional custom Streamable HTTP MCP endpoint URL.
+  commandFunction: |-
+    (config) => {
+      const env = {};
+      if (config.apiKey) env.MOVEKIT_API_KEY = config.apiKey;
+      if (config.url) env.MOVEKIT_MCP_URL = config.url;
+      return {
+        command: 'node',
+        args: ['bin/movekit-mcp.js'],
+        env
+      };
+    }
+  exampleConfig: {}

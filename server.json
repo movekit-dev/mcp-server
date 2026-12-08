@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.movekit/exercise-catalog",
+  "title": "MoveKit exercise catalogue",
+  "description": "Search MoveKit's 3D exercise animation catalogue and check a list of exercises against it. No key.",
+  "version": "1.1.0",
+  "websiteUrl": "https://movekit.com/docs/agents/mcp",
+  "repository": {
+    "url": "https://github.com/movekit-dev/mcp-server",
+    "source": "github",
+    "id": "1489069696"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://movekit.com/mcp/catalog"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@movekit-dev/mcp-server",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MOVEKIT_API_KEY",
+          "description": "Optional MoveKit API key to connect to https://movekit.com/mcp and check owned exercises. Leave empty for the free keyless catalogue.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

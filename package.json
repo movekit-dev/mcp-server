@@ -1,0 +1,66 @@
+{
+  "name": "@movekit-dev/mcp-server",
+  "version": "1.0.0",
+  "mcpName": "com.movekit/exercise-catalog",
+  "description": "MCP server for MoveKit's 697 looping 3D exercise animations and metadata. Works with no API key in Claude, Cursor, Codex, and ChatGPT.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "movekit-mcp-server": "./bin/movekit-mcp.js"
+  },
+  "files": [
+    "bin/movekit-mcp.js",
+    "src/index.js",
+    "src/index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/movekit-mcp.js",
+    "test": "node --test test/bridge.test.mjs",
+    "test:live": "node --test test/live.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "exercise-api",
+    "exercise-database",
+    "fitness",
+    "fitness-api",
+    "exercisedb-alternative",
+    "3d-animations",
+    "workout",
+    "claude",
+    "cursor",
+    "codex",
+    "chatgpt",
+    "movekit"
+  ],
+  "author": "MoveKit <hello@movekit.com> (https://movekit.com)",
+  "license": "MIT",
+  "homepage": "https://movekit.com/docs/agents/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/movekit-dev/mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/movekit-dev/mcp-server/issues",
+    "email": "hello@movekit.com"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  }
+}

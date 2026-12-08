@@ -1,0 +1,18 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "MoveKit MCP Server",
+  "description": "Zero-dependency MCP server for MoveKit's 697 3D exercise animations, metadata, form cues, and coverage checker. Works with no API key.",
+  "branch": "main",
+  "excludeFolders": [
+    "test"
+  ],
+  "excludeFiles": [
+    "LICENSE"
+  ],
+  "rules": [
+    "Install via npx -y @movekit-dev/mcp-server (always use the @movekit-dev scope).",
+    "Without MOVEKIT_API_KEY, the bridge connects to https://movekit.com/mcp/catalog with 9 read-only catalogue and visual workout tools.",
+    "With MOVEKIT_API_KEY or --api-key, the bridge connects to https://movekit.com/mcp with Bearer auth and exposes list_owned and get_buying_facts.",
+    "Free catalogue preview links are watermarked for evaluation only; paid H.264 MP4 clips are loopable (not seamless) and licensed for commercial self-hosting."
+  ]
+}
