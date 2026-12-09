@@ -5,7 +5,7 @@
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Official zero-dependency Model Context Protocol (MCP) server for [MoveKit](https://movekit.com): 697 looping 3D exercise animations, muscle and equipment filters, form cues, coverage checks, and interactive workout views.
+Official zero-dependency Model Context Protocol (MCP) server for [MoveKit](https://movekit.com): <!-- movekit:count -->697<!-- /movekit:count --> looping 3D exercise animations, muscle and equipment filters, form cues, coverage checks, and interactive workout views.
 
 Works out of the box with **no API key** in Claude Desktop, Claude Code, Cursor, VS Code, Codex, and ChatGPT.
 
@@ -166,7 +166,7 @@ In ChatGPT, open **Settings -> Apps / Connectors -> Create** (custom MCP server)
 
 | Tool | Endpoints | Description |
 | --- | --- | --- |
-| `search_exercises` | `/mcp/catalog`, `/mcp` | Search 697 exercises by name, muscle, or equipment with preview links |
+| `search_exercises` | `/mcp/catalog`, `/mcp` | Search <!-- movekit:count -->697<!-- /movekit:count --> exercises by name, muscle, or equipment with preview links |
 | `get_exercise` | `/mcp/catalog`, `/mcp` | Read public metadata fields for one exercise by ID or slug |
 | `get_exercise_cues` | `/mcp/catalog`, `/mcp` | Read audited step-by-step form cues, summary, and common mistakes |
 | `find_alternatives` | `/mcp/catalog`, `/mcp` | Find swap exercises targeting the same primary muscles |
@@ -205,9 +205,9 @@ MoveKit keeps catalogue discovery free and sells clean, unwatermarked commercial
 
 | Tier | What you get | Price |
 | --- | --- | --- |
-| **Free catalogue and MCP** | Full search across all 697 exercises via MCP and `/catalog.json`, watermarked preview videos and posters for evaluation and development, 2-exercise free sample ZIP (`pull-ups`, `dumbbell-chest-fly`), and CC BY 4.0 metadata in `movekit-dev/exercise-database`. Rate limits on `/mcp/catalog`: 30 req/min and 1,000 req/day (60 cue reads/day). | $0 (no key required) |
+| **Free catalogue and MCP** | Full search across all <!-- movekit:count -->697<!-- /movekit:count --> exercises via MCP and `/catalog.json`, watermarked preview videos and posters for evaluation and development, 2-exercise free sample ZIP (`pull-ups`, `dumbbell-chest-fly`), and CC BY 4.0 metadata in `movekit-dev/exercise-database`. Rate limits on `/mcp/catalog`: 30 req/min and 1,000 req/day (60 cue reads/day). | $0 (no key required) |
 | **Individual clips** | Clean, unwatermarked high-resolution H.264 MP4 video (loopable, not seamless), first-frame PNG poster, print-grade poster, JSON/CSV metadata, and API key access. Commercial use with no attribution required; self-hosting allowed. | $4.99 per exercise (one-time) |
-| **Exercise packs** | Starter Pack (175 exercises, $199), Home Pack (384 exercises, $269), Gym Pack (474 exercises, $329), Complete Pack (697 exercises, $399). Includes API access and 12 months of qualifying new releases on new pack purchases; everything added stays licensed permanently (renewal is optional). | $199 to $399 (one-time) |
+| **Exercise packs** | Starter Pack (<!-- movekit:pack-starter -->175<!-- /movekit:pack-starter --> exercises, $199), Home Pack (<!-- movekit:pack-home -->384<!-- /movekit:pack-home --> exercises, $269), Gym Pack (<!-- movekit:pack-gym -->474<!-- /movekit:pack-gym --> exercises, $329), Complete Pack (<!-- movekit:pack-complete -->697<!-- /movekit:pack-complete --> exercises, $399). Includes API access and 12 months of qualifying new releases on new pack purchases; everything added stays licensed permanently (renewal is optional). | $199 to $399 (one-time) |
 | **MoveKit Hosted (optional)** | Optional monthly CDN add-on serving the clips and posters you own from `media.movekit.com`. Requires owning at least one pack or single exercise. US list prices (localized for your country): 25 GB/mo at US$29, 100 GB/mo at US$99, 500 GB/mo at US$299. Never required to keep, download, or self-host owned files. | From US$29/month (optional) |
 
 See [movekit.com/pricing](https://movekit.com/pricing) and [movekit.com/license](https://movekit.com/license) for full details.

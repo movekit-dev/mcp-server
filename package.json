@@ -2,7 +2,7 @@
   "name": "@movekit-dev/mcp-server",
   "version": "1.0.0",
   "mcpName": "com.movekit/exercise-catalog",
-  "description": "MCP server for MoveKit's 697 looping 3D exercise animations and metadata. Works with no API key in Claude, Cursor, Codex, and ChatGPT.",
+  "description": "MCP server for MoveKit's looping 3D exercise animations and metadata. Works with no API key in Claude, Cursor, Codex, and ChatGPT.",
   "type": "module",
   "engines": {
     "node": ">=18.0.0"

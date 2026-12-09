@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "MoveKit MCP Server",
-  "description": "Zero-dependency MCP server for MoveKit's 697 3D exercise animations, metadata, form cues, and coverage checker. Works with no API key.",
+  "description": "Zero-dependency MCP server for MoveKit's 3D exercise animations, metadata, form cues, and coverage checker. Works with no API key.",
   "branch": "main",
   "excludeFolders": [
     "test"
