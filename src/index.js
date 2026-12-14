@@ -6,7 +6,7 @@
  * with Bearer authentication so account ownership tools also work.
  */
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.0.2";
 export const DEFAULT_CATALOG_URL = "https://movekit.com/mcp/catalog";
 export const DEFAULT_ACCOUNT_URL = "https://movekit.com/mcp";
 export const DEFAULT_TIMEOUT_MS = 30_000;
