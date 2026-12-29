@@ -5,7 +5,7 @@
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Official zero-dependency Model Context Protocol (MCP) server for [MoveKit](https://movekit.com): <!-- movekit:count -->787<!-- /movekit:count --> looping 3D exercise animations, muscle and equipment filters, form cues, coverage checks, and interactive workout views.
+Official zero-dependency Model Context Protocol (MCP) server for [MoveKit](https://movekit.com): <!-- movekit:count -->811<!-- /movekit:count --> looping 3D exercise animations, muscle and equipment filters, form cues, coverage checks, and interactive workout views.
 
 Works out of the box with **no API key** in Claude Desktop, Claude Code, Cursor, VS Code, Codex, and ChatGPT.
 
@@ -166,7 +166,7 @@ In ChatGPT, open **Settings -> Apps / Connectors -> Create** (custom MCP server)
 
 | Tool | Endpoints | Description |
 | --- | --- | --- |
-| `search_exercises` | `/mcp/catalog`, `/mcp` | Search <!-- movekit:count -->787<!-- /movekit:count --> exercises by name, muscle, or equipment with preview links |
+| `search_exercises` | `/mcp/catalog`, `/mcp` | Search <!-- movekit:count -->811<!-- /movekit:count --> exercises by name, muscle, or equipment with preview links |
 | `get_exercise` | `/mcp/catalog`, `/mcp` | Read public metadata fields for one exercise by ID or slug |
 | `get_exercise_cues` | `/mcp/catalog`, `/mcp` | Read audited step-by-step form cues, summary, and common mistakes |
 | `find_alternatives` | `/mcp/catalog`, `/mcp` | Find swap exercises targeting the same primary muscles |
@@ -205,9 +205,9 @@ MoveKit keeps catalogue discovery free and sells clean, unwatermarked commercial
 
 | Tier | What you get | Price |
 | --- | --- | --- |
-| **Free catalogue and MCP** | Full search across all <!-- movekit:count -->787<!-- /movekit:count --> exercises via MCP and `/catalog.json`, watermarked preview videos and posters for evaluation and development, 2-exercise free sample ZIP (`pull-ups`, `dumbbell-chest-fly`), and CC BY 4.0 metadata in `movekit-dev/exercise-database`. Rate limits on `/mcp/catalog`: 30 req/min and 1,000 req/day (60 cue reads/day). | $0 (no key required) |
+| **Free catalogue and MCP** | Full search across all <!-- movekit:count -->811<!-- /movekit:count --> exercises via MCP and `/catalog.json`, watermarked preview videos and posters for evaluation and development, 2-exercise free sample ZIP (`pull-ups`, `dumbbell-chest-fly`), and CC BY 4.0 metadata in `movekit-dev/exercise-database`. Rate limits on `/mcp/catalog`: 30 req/min and 1,000 req/day (60 cue reads/day). | $0 (no key required) |
 | **Individual clips** | Clean, unwatermarked high-resolution H.264 MP4 video (loopable, not seamless), first-frame PNG poster, print-grade poster, JSON/CSV metadata, and API key access. Commercial use with no attribution required; self-hosting allowed. | $<!-- movekit:price-clip -->4.99<!-- /movekit:price-clip --> per exercise (one-time) |
-| **Exercise packs** | Starter Pack (<!-- movekit:pack-starter -->207<!-- /movekit:pack-starter --> exercises, $<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->), Home Pack (<!-- movekit:pack-home -->445<!-- /movekit:pack-home --> exercises, $<!-- movekit:price-home -->269<!-- /movekit:price-home -->), Gym Pack (<!-- movekit:pack-gym -->543<!-- /movekit:pack-gym --> exercises, $<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->), Complete Pack (<!-- movekit:pack-complete -->787<!-- /movekit:pack-complete --> exercises, $<!-- movekit:price-complete -->399<!-- /movekit:price-complete -->). Includes API access and 12 months of qualifying new releases on new pack purchases; everything added stays licensed permanently (renewal is optional). | $<!-- movekit:price-starter -->199<!-- /movekit:price-starter --> to $<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (one-time) |
+| **Exercise packs** | Starter Pack (<!-- movekit:pack-starter -->226<!-- /movekit:pack-starter --> exercises, $<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->), Home Pack (<!-- movekit:pack-home -->469<!-- /movekit:pack-home --> exercises, $<!-- movekit:price-home -->269<!-- /movekit:price-home -->), Gym Pack (<!-- movekit:pack-gym -->567<!-- /movekit:pack-gym --> exercises, $<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->), Complete Pack (<!-- movekit:pack-complete -->811<!-- /movekit:pack-complete --> exercises, $<!-- movekit:price-complete -->399<!-- /movekit:price-complete -->). Includes API access and 12 months of qualifying new releases on new pack purchases; everything added stays licensed permanently (renewal is optional). | $<!-- movekit:price-starter -->199<!-- /movekit:price-starter --> to $<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (one-time) |
 
 See [movekit.com/pricing](https://movekit.com/pricing) and [movekit.com/license](https://movekit.com/license) for full details.
 
